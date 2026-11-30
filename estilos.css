@@ -1,85 +1,240 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
 body {
     margin: 0;
-    background-color: lightgray;
-    font-family: "Montserrat", sans-serif;
-    color: #030303;
+    background-color: #f4f1e9;
+    font-family: Arial, sans-serif;
+    color: #292929;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #332b39;
+    color: white;
+    text-align: center;
+    padding: 76px 15px;
+    background-image: url("img/fondo-inicio.png");
+    background-size: cover;
+    background-position: center;
 }
 
 h1 {
-    color: rgb(248, 247, 247);
-    font-size: 3em;
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+h1 span {
+    color: #b9ca94;
+}
+
+header p {
+    margin-bottom: 0;
+    color: #dddddd;
 }
 
 nav {
-    background-color: #a7b485;
-    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     padding: 10px;
+    background-color: #b9ca94;
     text-align: center;
 }
+
 nav a {
-    color: rgb(9, 9, 9);
-    text-decoration: none;
-    margin: 0 10px;
+    display: inline-block;
+    margin: 5px 12px;
+    color: #222222;
     font-weight: bold;
-}  
-#estado{
-    color: rgb(9, 9, 9);
     text-decoration: none;
-    margin: 0 12px;
-    font-weight: bold;
 }
-#estado h2{
-    color: rgb(9, 9, 9);
-    text-decoration: none;
-    margin: 0 12px;
-    font-weight: bold;
-}
+
 nav a:hover {
-    color: rgb(241, 3, 3);
+    color: #49335e;
+    text-decoration: underline;
 }
-h2{
+
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: white;
+}
+
+.destacada {
+    border: 2px solid #695079;
+    background-color: #e8ddf1;
+}
+
+h2 {
+    margin-top: 0;
+    color: #49335e;
     font-size: 1.5rem;
-    padding: 10px;
 }
 
-header p{
-    line-height: 1.5;
-    color: rgb(163, 220, 31);
-
+h3 {
+    color: #49335e;
 }
 
-header p{
-    font-size: 1.1rem;
+li {
+    margin-bottom: 6px;
+}
+
+a {
+    color: #543173;
+}
+
+a:hover {
+    color: #762f98;
+}
+
+.aviso {
+    color: #812b24;
     font-weight: bold;
 }
 
-header{
-    padding: 30px;
+figure {
+    margin: 20px 0 0;
     text-align: center;
-    background-color: #222;
-    color: ghostwhite;
 }
 
-main{
-    padding: 10px;
-    margin: auto;
+figure img {
+    width: 150px;
+    max-width: 100%;
 }
 
-section{
-    background-color: ghostwhite;
-    padding: 15px;
-    margin-bottom: 15px;
+figcaption {
+    margin-top: 5px;
+    color: #49335e;
+    font-size: 0.9rem;
 }
-.hola{
-    background-color: rgb(185, 148, 214);
-    padding: 10px;
-    margin-bottom: 10px;
-}
-footer{
-    padding: 15px;
-    text-align: center;
+
+.titulo-ficha {
+    margin-top: 0;
     font-weight: bold;
-    color: rgb(6, 6, 255);
+    color: #49335e;
+}
+
+.resumen {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.ficha {
+    background-color: #edf1e5;
+    padding: 1rem;
+    border: 1px solid #687a46;
+}
+
+.ficha h3 {
+    margin: 0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.formulario-caso {
+    max-width: 36rem;
+}
+
+.campo > label {
+    display: block;
+    margin: 1rem 0 0.3rem;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.65rem;
+    font: inherit;
+    border: 1px solid #756b79;
+}
+
+fieldset.campo {
+    margin: 1rem 0;
+    border: 1px solid #756b79;
+}
+
+fieldset.campo label {
+    margin: 0.3rem 0;
+}
+
+.formulario-caso button {
+    margin-top: 1rem;
+    padding: 0.7rem 1rem;
+    background-color: #49335e;
+    color: white;
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+.formulario-caso button:hover {
+    background-color: #32213f;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 3px solid #785193;
+    outline-offset: 2px;
+}
+
+footer {
+    padding: 20px 15px;
+    background-color: #332b39;
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    margin-top: 0;
+}
+
+footer a {
+    color: #b9ca94;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.cabecera-caso {
+    position: relative;
+}
+
+.estado-caso {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    padding: 4px 10px;
+    background-color: #e8ddf1;
+    color: #49335e;
+    font-weight: bold;
+}
+
+@media (max-width: 40rem) {
+    .estado-caso {
+        position: static;
+        display: inline-block;
+    }
+
+    .resumen {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section {
+        padding: 1rem;
+    }
 }
