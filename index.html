@@ -1,70 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema experimental para detectar excusas de alumnos">
-    <meta name="keywords" content="excusas, estudiantes, detector, excusómetro">
-    <link rel="shortcut icon" href="img/robot-solid-full.svg" type="image/x-icon">
+    <meta name="description"
+        content="Cuaderno de Izan sobre entregas de clase: el caso de la fecha mal apuntada y una ficha para contar otro incidente.">
     <link rel="stylesheet" href="estilos.css">
     <title>Excusómetro</title>
-    <style>
-
-    </style>
 </head>
 
 <body>
     <header>
-        <h1 >Excusómetro</h1>
-        <p >Excusas que necesitan supervisión profesional</p>
+        <h1>Excus<span>ómetro</span></h1>
+        <p>Investigamos las excusas más sospechosas de clase</p>
     </header>
 
-    <article class="excusa"></article>
     <nav>
-        <a href="#Que-hacemos">Que hacemos?</a>
-        <a href="#Como-funciona">Como funciona?</a>
-        <a href="#Estado-del-sistema">Estado del sistema</a>
+        <a href="#mision">¿Qué hacemos?</a>
+        <a href="#proceso">¿Cómo funciona?</a>
+        <a href="#archivo">Ejemplos de excusas</a>
+        <a href="#estado">¿Qué día era?</a>
+        <a href="#registro">Contar un caso</a>
     </nav>
 
     <main>
-        <section id="Que-hacemos">
-        <section class="hola">
+        <section id="mision" class="destacada">
             <h2>¿Qué hacemos?</h2>
-            <p>Analizamos excusas académicas mediante tecnología poco fiable</p>
+            <p>Analizamos las historias que aparecen cuando llega el día de entregar un trabajo.</p>
             <ul>
-                <li>Detectamos excusas</li>
-                <li>Emitimos veredictos</li>
-                <li>Generamos estadísticas</li>
-                <li>casos prácticos</li>
+                <li>Detectamos excusas repetidas</li>
+                <li>Investigamos trabajos que desaparecen.</li>
+                <li>Valoramos la originalidad de cada historia.</li>
+                <li>Guardamos los casos más curiosos.</li>
             </ul>
+            <p>El último caso es el de una práctica que Izan pensaba entregar el viernes. Puedes leer qué pasó en el <a
+                    href="paginas/expediente.html">expediente de Izan</a>.</p>
         </section>
-        <section>
-            <section id="Como-funciona"></section>
+
+        <section id="proceso">
             <h2>¿Cómo funciona?</h2>
-            <p>Recibimos la excusa, la estudiamos y emitimos un veredicto</p>
-            <ol >
-                <li>Recibimos una excusa</li>
-                <li>Comprobamos su nivel de drama</li>
-                <li>Calculamos su credibilidad</li>
+            <p>Antes de aceptar una excusa, seguimos estos pasos:</p>
+            <ol>
+                <li>Escuchamos la versión del estudiante.</li>
+                <li>Buscamos detalles que no encajan.</li>
+                <li>Comprobamos si ya ha usado esa excusa.</li>
+                <li>Decidimos si merece otra oportunidad.</li>
             </ol>
         </section>
-        <section><section id="Estado-del-sistema"></section>
-        <section class="hola">
-            <h2>Estado del sistema</h2>
-            <p>Sistema preparado para recibir excusas</p>
-            <ul>
-                <li>Protección de datos</li>
-                <li>Seguridad informática</li>
-                <li>precisión en los resultados</li>
-            </ul>
+
+        <section id="archivo">
+            <h2>Ejemplos de excusas</h2>
+            <div class="resumen">
+                <article class="ficha">
+                    <h3>Pensaba que era para el viernes</h3>
+                    <p>Apunté viernes en mi agenda y la entrega cerraba el jueves</p>
+                    <a href="paginas/expediente.html">Abrir el expediente de Izan</a>
+                </article>
+                <article class="ficha">
+                    <h3>Pasé el enlace equivocado</h3>
+                    <p>En la entrega quedó el enlace a una copia que pedía acceso</p>
+                </article>
+                <article class="ficha">
+                    <h3>Me dejé la libreta en casa</h3>
+                    <p>Llevaba los ejercicios hechos pero metí otra libreta en la mochila</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="estado">
+            <h2>¿Qué día era?</h2>
+            <p>El viernes, cuando Izan entró para entregar la práctica, el plazo ya había terminado.</p>
+            <div class="resumen">
+                <article class="ficha">
+                    <h3>Jueves</h3>
+                    <p>Era el último día para entregar la práctica, según Moodle</p>
+                </article>
+                <article class="ficha">
+                    <h3>Viernes</h3>
+                    <p>Era el día que Izan había apuntado en su agenda</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="registro">
+            <h2>Cuenta tu versión</h2>
+            <p>Prepara una ficha de prueba con un alias y un caso inventado.</p>
+            <form class="formulario-caso" action="paginas/recibida.html">
+                <div class="campo">
+                    <label for="alias">Alias de clase (mínimo 3 caracteres)</label>
+                    <input type="text" id="alias" name="alias" required minlength="3">
+                </div>
+
+                <div class="campo">
+                    <label for="asignatura">¿De qué asignatura era? (opcional)</label>
+                    <input type="text" id="asignatura">
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha del incidente</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">¿Qué pasó con la entrega?</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Elige una opción</option>
+                        <option value="version">Subí otra versión</option>
+                        <option value="vacio">El archivo llegó vacío</option>
+                        <option value="plazo">Confundí el plazo</option>
+                        <option value="otro">Me pasó otra cosa</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="aviso">¿A quién avisaste? (opcional)</label>
+                    <select id="aviso">
+                        <option value="">Elige una opción</option>
+                        <option value="profesor">Al profesor</option>
+                        <option value="companero">A un compañero</option>
+                        <option value="nadie">A nadie</option>
+                    </select>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>¿Conservas alguna prueba?</legend>
+                    <label><input type="radio" name="prueba" value="si" required> Sí, puedo enseñarla</label>
+                    <label><input type="radio" name="prueba" value="no"> Todavía no</label>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="relato">Tu versión de los hechos (30 a 350 caracteres)</label>
+                    <textarea id="relato" rows="4" minlength="30" maxlength="350" required></textarea>
+                </div>
+                <div class="campo">
+                    <label><input type="checkbox" name="revisada" required> He revisado mi ficha</label>
+                </div>
+                <button type="submit">Comprobar ficha</button>
+            </form>
         </section>
     </main>
 
     <footer>
-        <p>Instituto de Análisis de Excusas Académicas</p>
+        <p>Excusómetro - Proyecto de Izan Martínez</p>
+        <a href="https://github.com/izanmj1025-boop/MartinezIzan_Excusemtro">Repositorio del proyecto</a>
     </footer>
-
 </body>
 
 </html>
